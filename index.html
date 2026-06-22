@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md. Forkanujjaman | Senior Executive Production</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#0f172a;
+    --card:#111827;
+    --text:#f8fafc;
+    --muted:#94a3b8;
+    --primary:#16a34a;
+    --border:rgba(255,255,255,.08);
+    --shadow:0 10px 40px rgba(0,0,0,.25);
+}
+
+.light{
+    --bg:#f8fafc;
+    --card:#ffffff;
+    --text:#0f172a;
+    --muted:#64748b;
+    --primary:#16a34a;
+    --border:rgba(15,23,42,.08);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    transition:.3s;
+}
+
+.container{
+    width:min(1200px,92%);
+    margin:auto;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    backdrop-filter:blur(12px);
+    background:rgba(15,23,42,.8);
+    border-bottom:1px solid var(--border);
+}
+
+.light nav{
+    background:rgba(255,255,255,.85);
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo{
+    font-weight:800;
+    font-size:1.2rem;
+}
+
+.nav-links{
+    display:flex;
+    gap:24px;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--text);
+    font-size:.95rem;
+}
+
+.toggle{
+    border:none;
+    padding:10px 14px;
+    border-radius:10px;
+    cursor:pointer;
+    background:var(--primary);
+    color:#fff;
+}
+
+.hero{
+    min-height:90vh;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    line-height:1.1;
+}
+
+.hero-content h2{
+    color:var(--primary);
+    margin:15px 0;
+}
+
+.hero-content p{
+    color:var(--muted);
+    line-height:1.8;
+}
+
+.btns{
+    margin-top:30px;
+    display:flex;
+    gap:15px;
+}
+
+.btn{
+    padding:14px 22px;
+    text-decoration:none;
+    border-radius:12px;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:var(--primary);
+    color:white;
+}
+
+.btn-outline{
+    border:1px solid var(--border);
+    color:var(--text);
+}
+
+.hero-img{
+    text-align:center;
+}
+
+.hero-img img{
+    width:350px;
+    max-width:100%;
+    border-radius:24px;
+    box-shadow:var(--shadow);
+}
+
+section{
+    padding:100px 0;
+}
+
+.section-title{
+    font-size:2rem;
+    margin-bottom:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:var(--card);
+    border:1px solid var(--border);
+    padding:25px;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.card p, .card li{
+    color:var(--muted);
+    line-height:1.8;
+}
+
+.timeline{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    color:var(--primary);
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid var(--border);
+    color:var(--muted);
+}
+
+.reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all .8s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:900px){
+    .hero{
+        grid-template-columns:1fr;
+        text-align:center;
+        padding-top:60px;
+    }
+
+    .hero-content h1{
+        font-size:2.8rem;
+    }
+
+    .nav-links{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="container navbar">
+        <div class="logo">Md. Forkanujjaman</div>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="toggle" onclick="toggleTheme()">🌙 Mode</button>
+    </div>
+</nav>
+
+<section class="hero container">
+    <div class="hero-content reveal">
+        <h1>Md. Forkanujjaman</h1>
+        <h2>Senior Executive, Production</h2>
+
+        <p>
+            Registered Pharmacist (Grade-A) with more than 12 years of experience
+            in pharmaceutical manufacturing, GMP compliance, production planning,
+            SOP development, workforce management and operational excellence.
+        </p>
+
+        <div class="btns">
+            <a href="#contact" class="btn btn-primary">Contact Me</a>
+            <a href="#experience" class="btn btn-outline">View Experience</a>
+        </div>
+    </div>
+
+    <div class="hero-img reveal">
+        <img src="WhatsApp Image 2026-06-22 at 12.48.59 PM.jpeg" alt="Md. Forkanujjaman">
+    </div>
+</section>
+
+<section id="about">
+    <div class="container reveal">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="card">
+            <p>
+                Experienced pharmaceutical professional currently working at
+                Opsonin Pharma Limited. Skilled in production scheduling,
+                manpower utilization, machine management, GMP documentation,
+                SOP preparation, training coordination and quality-focused
+                manufacturing operations.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="experience">
+    <div class="container reveal">
+        <h2 class="section-title">Work Experience</h2>
+
+        <div class="timeline">
+            <div class="card">
+                <h3>Senior Executive, Production</h3>
+                <p><strong>Opsonin Pharma Limited</strong></p>
+                <p>December 2012 – Present</p>
+
+                <ul style="margin-top:15px;padding-left:20px;">
+                    <li>Production supply planning and execution.</li>
+                    <li>Schedule preparation and monitoring.</li>
+                    <li>Efficient utilization of manpower, machine and time.</li>
+                    <li>Overall cleaning and labeling supervision.</li>
+                    <li>SOP preparation and employee training.</li>
+                    <li>Review and maintenance of GMP documentation.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="education">
+    <div class="container reveal">
+        <h2 class="section-title">Education</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>M. Pharm</h3>
+                <p>University of Development Alternative (UODA)</p>
+                <p>CGPA: 3.76 / 4.00</p>
+                <p>2018</p>
+            </div>
+
+            <div class="card">
+                <h3>B. Pharm</h3>
+                <p>Stamford University Bangladesh</p>
+                <p>CGPA: 3.63 / 4.00</p>
+                <p>2010</p>
+            </div>
+
+            <div class="card">
+                <h3>Professional Membership</h3>
+                <p>Registered Pharmacist (Grade-A)</p>
+                <p>Registration No: 9442</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container reveal">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="grid">
+            <div class="card">GMP Documentation</div>
+            <div class="card">Production Planning</div>
+            <div class="card">SOP Preparation</div>
+            <div class="card">Training & Development</div>
+            <div class="card">Quality Compliance</div>
+            <div class="card">Microsoft Office Suite</div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container contact reveal">
+        <h2 class="section-title">Contact</h2>
+
+        <div class="card">
+            <p><strong>Email:</strong></p>
+            <p>
+                <a href="mailto:forkan.bph@gmail.com">
+                    forkan.bph@gmail.com
+                </a>
+            </p>
+
+            <br>
+
+            <p><strong>Location:</strong></p>
+            <p>Barishal, Bangladesh</p>
+
+            <br>
+
+            <p><strong>Phone:</strong></p>
+            <p>+8801711993095</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2025 Md. Forkanujjaman | Pharmaceutical Production Professional
+</footer>
+
+<script>
+function toggleTheme(){
+    document.body.classList.toggle("light");
+}
+
+const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add("active");
+        }
+    });
+},{threshold:.15});
+
+document.querySelectorAll(".reveal").forEach(el=>{
+    observer.observe(el);
+});
+</script>
+
+</body>
+</html>
